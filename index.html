@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=20261124-editorial" />
+  <link rel="stylesheet" href="/style.css?v=20261229-gold" />
 
 <style>
 .november-offer-actions { display:flex; flex-wrap:wrap; gap:10px; }
@@ -162,7 +162,7 @@
 <header class="site-header">
   <div class="container nav-wrap">
     <a href="/" class="brand" aria-label="Newnan Family Chiropractic home">
-      <picture><source srcset="/images/logo-approved.webp" type="image/webp"><img decoding="async" width="1536" height="804" src="/images/logo-approved.png" alt="Newnan Family Chiropractic logo"></picture>
+      <span class="nf-name">Newnan Family<small>Chiropractic</small></span>
     </a>
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-controls="navMenu" aria-expanded="false">☰</button>
     <nav class="nav" id="navMenu" aria-label="Main navigation">
@@ -180,7 +180,25 @@
 <main id="main-content">
 
 
-<section class="home-office-summary" aria-label="Address, phone and office hours">
+<section class="nf-intro">
+  <div class="nf-copy">
+    <p>Newnan, Georgia</p>
+    <h1>Chiropractic care <em>for your family.</em></h1>
+    <div class="nf-sign" role="img" aria-label="Dr. Tuan Truong, DC"></div>
+    <div class="nf-actions">
+      <a class="btn btn-primary" href="tel:+17706839105"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M5 2h3l2 6-3 2q2 5 7 7l2-3 6 2v3q0 3-3 3C10 22 2 14 2 5q0-3 3-3"/></svg> Call the Office</a>
+      <a href="/new-patients">Your first visit →</a>
+    </div>
+  </div>
+  <div class="nf-art" aria-hidden="true"></div>
+</section>
+<nav class="nf-links" aria-label="Plan your visit">
+ <a href="/schedule"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v16H4zM8 2v6m8-6v6M4 10h16M8 15l3 3 5-5"/></svg>Request an Appointment</a>
+ <a href="#office-hours"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 5v7l5 3"/></svg>Office Hours</a>
+ <a href="https://www.google.com/maps/dir/?api=1&amp;destination=197+Jefferson+Parkway,+Newnan,+GA+30263&amp;destination_place_id=ChIJSRptjB7G9IgRODOgvMm7GgQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22Q4 14 4 10a8 8 0 0 1 16 0q0 4-8 12Z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a>
+</nav>
+<div class="nf-walk">Walk-ins welcome during office hours. <a href="#patient-reviews">Read patient reviews ↗</a></div>
+<section class="home-office-summary" id="office-hours" aria-label="Address, phone and office hours">
   <div class="container home-office-grid">
     <a class="home-office-address" href="https://www.google.com/maps/dir/?api=1&amp;destination=197+Jefferson+Parkway,+Newnan,+GA+30263&amp;destination_place_id=ChIJSRptjB7G9IgRODOgvMm7GgQ" target="_blank" rel="noopener"><span>197 Jefferson Parkway<br>Newnan, GA 30263</span><span class="home-office-directions">Get directions ↗</span></a>
     <a class="home-office-contact" href="tel:+17706839105">(770) 683-9105</a>
@@ -191,29 +209,6 @@
       <div><dt>Sat & Sun</dt><dd>Closed</dd></div>
     </dl></div>
     
-  </div>
-</section>
-<section class="hero premium-hero">
-  <div class="hero-glow hero-glow-one"></div>
-  <div class="hero-glow hero-glow-two"></div>
-  <div class="container hero-grid">
-    <div class="hero-content">
-      <p class="eyebrow">Newnan Family Chiropractic</p>
-      <h1>Chiropractor in Newnan, GA</h1>
-      <p class="hero-walkins">Walk-ins welcome during office hours.</p>
-      <p class="hero-text">Dr. Tuan Truong, D.C., has cared for Coweta County families for more than 25 years. Visit our office on Jefferson Parkway for back pain, neck pain, sciatica, headaches, or mobility concerns.</p>
-      <div class="hero-actions">
-        <a href="tel:+17706839105" class="btn btn-primary">Call the Office</a>
-        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=197+Jefferson+Parkway,+Newnan,+GA+30263&amp;destination_place_id=ChIJSRptjB7G9IgRODOgvMm7GgQ" class="btn btn-outline">Get Directions</a>
-      </div>
-      <div class="hero-proof">
-        <p><a href="#patient-reviews">Read patient reviews on Google</a></p>
-      </div>
-    </div>
-    <figure class="hero-portrait">
-      <picture><source srcset="/images/dr-tuan-truong-home.webp" type="image/webp"><img src="/images/dr-tuan-truong-home.jpg" width="960" height="1200" alt="Dr. Tuan Truong, chiropractor at Newnan Family Chiropractic" fetchpriority="high" decoding="async"></picture>
-      <figcaption>Dr. Tuan Truong, D.C. <span>Serving Newnan for more than 25 years</span></figcaption>
-    </figure>
   </div>
 </section>
 <section class="november-offer" aria-labelledby="november-offer-title">
@@ -241,7 +236,7 @@
   <div class="container split-grid">
     <div>
       <p class="eyebrow">Why Choose Us</p>
-      <h2>A local office built around trust, comfort, and clear care.</h2>
+      <h2>Your family chiropractor in Newnan, GA</h2>
     </div>
     <div>
       <p>Patients choose Newnan Family Chiropractic because the office feels personal, not rushed. Dr. Truong takes time to listen, explain care options, and help patients understand what to expect.</p>
@@ -375,7 +370,7 @@
 </main>
 <footer class="footer">
   <div class="container footer-grid">
-    <div><picture><source srcset="/images/logo-approved.webp" type="image/webp"><img loading="lazy" decoding="async" width="1536" height="804" src="/images/logo-approved.png" alt="Newnan Family Chiropractic logo" class="footer-logo"></picture><p>Newnan Family Chiropractic with Dr. Tuan Truong, D.C.</p></div>
+    <div><span class="nf-name">Newnan Family<small>Chiropractic</small></span><p>Newnan Family Chiropractic with Dr. Tuan Truong, D.C.</p></div>
     <div><h2 class="footer-title">Contact</h2><p>197 Jefferson Parkway<br>Newnan, GA 30263</p><a href="tel:+17706839105">(770) 683-9105</a></div>
     <div><h2 class="footer-title">Pages</h2><a href="/about">Dr. Truong</a><a href="/services">Services</a><a href="/new-patients">New Patients</a><a href="/schedule">Request an Appointment</a><a href="/contact">Contact</a></div>
     <div><h2 class="footer-title">Resources</h2><a href="/privacy-policy">Privacy Policy</a><a href="/hipaa-notice">HIPAA Notice</a><a href="/terms">Terms of Use</a><a href="/accessibility">Accessibility</a><a href="/sitemap">Sitemap</a></div>
@@ -385,8 +380,9 @@
 <div class="mobile-action-bar">
   <a href="tel:+17706839105">Call</a>
   <a href="https://www.google.com/maps/dir/?api=1&amp;destination=197+Jefferson+Parkway,+Newnan,+GA+30263&amp;destination_place_id=ChIJSRptjB7G9IgRODOgvMm7GgQ" target="_blank" rel="noopener">Directions</a>
-  <a href="/contact">Visit Hours</a>
+  <a href="/contact#office-hours">Visit Hours</a>
 </div>
 <script src="/script.js?v=20261102-seo2"></script>
 </body>
 </html>
+
