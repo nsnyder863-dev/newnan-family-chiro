@@ -338,3 +338,104 @@ h1, h2, .page-hero h1, .article-card h2,
   .home-office-summary .home-office-hours dl > div { grid-template-columns: 6rem 1fr; }
   .home-office-summary .home-office-hours dd { font-size: .875rem; }
 }
+
+
+/* Newnan Family — graphite and champagne */
+:root{--gold:#e6c483;--navy:#151414;--navy-2:#201e1c;--navy-3:#39332d;--copper:#805b21;--line:#dacfbf;--display:"Bodoni Moda",Georgia,"Times New Roman",serif}
+body .site-header,body .footer,.site-header .nav,body .mobile-action-bar{background:#0c0b0b;color:#fff8eb;border-color:#947645}
+.site-header .nav-wrap{padding:18px 0;max-width:1540px;width:94%}
+.site-header .brand{display:block;line-height:1}
+.nf-name{display:inline-block;text-align:center;text-transform:uppercase;font:normal clamp(17px,1.66vw,28px)/1.2 var(--display);letter-spacing:.12em;white-space:nowrap;color:#fff8ea}
+.nf-name small{display:flex;align-items:center;gap:8px;color:var(--gold);font:500 .52em/1.6 Arial,sans-serif;letter-spacing:.4em}
+.nf-name small:before,.nf-name small:after{content:"";height:1px;background:currentColor;flex:1}
+.footer .nf-name{font-size:18px;margin-bottom:1em}
+.appointment-card .nf-name,.appointment-card .nf-name small{color:#815b21}
+.site-header .nav a,.site-header .menu-toggle{color:#fff8ed;background:transparent;font-weight:500}
+.site-header .nav a:hover,.site-header .nav a[aria-current]{color:var(--gold);text-decoration-color:var(--gold)}
+.site-header .nav .nav-call,.site-header .menu-toggle{border:1px solid #c5a76c;border-radius:4px;color:var(--gold)!important;box-shadow:none}
+.site-header .nav{border-color:#876a40;max-height:80dvh;overflow:auto}
+body .btn-primary{background:linear-gradient(105deg,#d3aa64,#f6dda2,#d7ae69);color:#110e09;gap:10px;border:0}
+body .btn-primary:hover{background:#ffe4ad;color:#100e0b}
+body .hero,body .page-hero,body .schedule-panel{background:linear-gradient(115deg,#090909,#24211f);color:#faf2e5}
+body .hero .hero-text,body .page-hero p,body .schedule-panel p{color:#ece4d9}
+body .hero .btn-outline,body .page-hero .btn-outline{color:#f4d499;border-color:#c7a46a}
+body .hero .btn-outline:hover,body .page-hero .btn-outline:hover{background:#30271c}
+body .hero h1,body .page-hero h1,body .schedule-panel h2{color:#fff8eb}
+body .hero .hero-badge,body .page-hero .eyebrow{color:#e9c884;background:none}
+body .footer{border-top:1px solid #987b4d}
+body .footer .footer-title{color:var(--gold)}
+body .november-offer,body .doctor-section,body .contact-premium,body .conditions-section{background:#f4eee4}
+body .home-office-summary{scroll-margin-top:110px}
+.nf-intro{display:grid;grid-template-columns:51% 49%;align-items:center;background:#070707;color:#fff8ec}
+.nf-copy{padding:4vw 0 4vw 6vw}
+.nf-copy p{font:500 1.17vw/1.4 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:1.5vw}
+.nf-copy p:before{content:"";width:4vw;height:1px;background:currentColor}
+.nf-copy h1{font:400 5.75vw/1.04 var(--display);letter-spacing:-.049em;margin:1.8vw 0;color:inherit;max-width:none}
+.nf-copy em{color:#eecb85;display:block}
+.nf-art{background-image:url(/images/nf-slate.webp);background-repeat:no-repeat}
+.nf-art{aspect-ratio:812/688;background-size:205.91% auto;background-position:100% 43.08%;mask-image:linear-gradient(90deg,transparent,#000 12%)}
+.nf-actions,.nf-links,.nf-links a{display:flex;align-items:center}
+.nf-actions{gap:3vw;margin-top:2.2vw}
+.nf-actions a,.nf-links a{font-size:clamp(15px,1.35vw,23px);color:#fff6e8}
+.nf-actions .btn{padding:1vw 2.55vw;font-weight:600;min-height:46px}
+.nf-links{background:#100f0e;padding:2vw 4vw;border-block:1px solid #977844}
+.nf-links a{flex:1;justify-content:center;gap:1vw;min-height:44px}
+.nf-links a+a{border-left:1px solid #95764d}
+.nf-links svg{width:1.7em;fill:none;stroke:var(--gold);stroke-width:1.3;stroke-linecap:round}
+.nf-links a:hover,.nf-actions a:not(.btn):hover{color:var(--gold);text-decoration:underline}
+.nf-walk{text-align:center;padding:18px;background:#211e1a;color:#fff9ea}
+.nf-walk a{color:var(--gold);text-decoration:underline}
+@media(max-width:760px){
+ .nf-intro{display:flex;flex-direction:column-reverse;text-align:center}
+ .nf-art{width:min(72vw,330px);mask-image:radial-gradient(ellipse closest-side,black 80%,transparent 120%)}
+ .nf-copy{padding:0 2vw 28px}
+ .nf-copy p{justify-content:center;font-size:11px;gap:12px}
+ .nf-copy p:after{content:"";width:4vw;height:1px;background:currentColor}
+ .nf-copy h1{font-size:min(11.6vw,66px);margin:14px auto}
+ .nf-actions{justify-content:center;gap:5vw;margin-top:18px}
+ .nf-actions .btn{padding:12px 14px}
+ .nf-actions a{font-size:clamp(13px,3.6vw,17px)}
+ .nf-links{padding:14px 0}
+ .nf-links a{flex-direction:column;text-align:center;font-size:13px;padding:0 5px;line-height:1.3;min-height:64px;gap:7px}
+ .nf-walk a{display:block}
+}
+body .mobile-action-bar a{color:#fff7e7;font-weight:600}
+body .mobile-action-bar a:nth-child(3){background:#e6c483;color:#131111}
+.site-header .brand{aspect-ratio:auto;overflow:visible}
+.nf-actions .btn-primary{color:#100d08;width:auto;white-space:nowrap}
+.nf-actions a{white-space:nowrap}
+@media(max-width:760px){
+ .site-header .nav-wrap{padding:10px 0}
+ .nf-actions .btn-primary{gap:6px}
+ .nf-art{mask-image:radial-gradient(ellipse closest-side,black 78%,transparent 101%)}
+}
+body.page-schedule .appointment-intro{background:linear-gradient(115deg,#090909,#24211f);color:#f8f0e4}
+body.page-schedule .appointment-intro :is(h1,p){color:inherit}
+body.page-schedule .appointment-intro :is(.eyebrow,a){color:#ebc785}
+
+/* Editorial typography */
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:Cinzel;src:url(/fonts/cinzel-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url(/fonts/manrope-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;src:url(/fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+body,body :is(button,input,textarea,select,.btn,.nav,.eyebrow,.nf-copy p){font-family:Manrope,Arial,sans-serif}
+body :is(h1,h2,h3){font-family:var(--display);font-weight:400;letter-spacing:-.025em;line-height:1.18}
+body .nf-name,.nf-doctor{font-family:Cinzel,Georgia,serif;font-weight:500}
+.nf-name small{font-family:Manrope,Arial,sans-serif;letter-spacing:.42em}
+.nf-copy h1{font-size:4.85vw;line-height:1.14;letter-spacing:-.038em;margin:1.55vw 0 2.3vw}
+.nf-copy em{color:#e7c78b}
+.nf-copy p{font-size:clamp(10px,.85vw,18px);font-weight:600;letter-spacing:.38em}
+.nf-doctor{display:flex;align-items:center;gap:1.3vw;font-size:clamp(14px,1.36vw,28px);letter-spacing:.13em;color:#f1e6d4}
+.nf-doctor:after{content:"";width:5vw;height:1px;background:#9a7947}
+.nf-actions{margin-top:3vw}
+.nf-actions a,.nf-links a{font-size:clamp(14px,1.1vw,22px);letter-spacing:.035em}
+.nf-actions .btn-primary{border-radius:2px;background:linear-gradient(120deg,#cfa969,#efdbad,#d3b075)}
+@media(max-width:760px){
+ .nf-copy h1{font-size:min(9.9vw,64px);margin:16px auto 20px}
+ .nf-doctor{justify-content:center;font-size:clamp(13px,3.7vw,18px)}
+ .nf-doctor:after{display:none}
+ .nf-actions{margin-top:24px}
+ .nf-actions a{font-size:clamp(12px,3.4vw,16px)}
+ .nf-links a{font-size:12px}
+}
