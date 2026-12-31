@@ -1,58 +1,71 @@
-.welcome{background:#151513;color:#faf6ed;padding:0;margin:0;--accent:#dfc38e;--edge:max(7vw, (100vw - 1220px)/2);font:400 16px/1.7 Manrope,Arial,sans-serif}
-.welcome a{color:inherit}
-.welcome a:hover{text-decoration:underline;text-underline-offset:5px}
-.welcome header,.welcome footer,#navMenu,.welcome footer nav{display:flex;align-items:center}
-.welcome header,.welcome footer{justify-content:space-between;padding:15px 5%;background:#10100f;position:relative;z-index:2}
-#navMenu{gap:2vw;font-size:14px}
-
+.practice{--gold:#e2c58d;--pad:max(6.5vw,(100vw - 1200px)/2);background:#101010;color:#fffaf1;font:400 16px/1.7 Manrope,Arial,sans-serif;padding:0}
+.practice a{color:inherit}
+.practice a:hover{text-decoration:underline;text-underline-offset:5px}
+.practice header,#navMenu,.lockup,.actions,.arrival,.location-links,#patient-reviews,.practice footer,.practice footer nav{display:flex;align-items:center}
+.practice header{justify-content:space-between;padding:15px 5%;position:relative;z-index:2;border-bottom:1px solid #dab67950;background:#101010}
+.lockup{width:clamp(224px,22vw,320px);gap:3%;max-width:calc(100% - 56px)}
+/* Only the monogram and lettering from the supplied artwork appear in the header. */
+.lockup span{background-image:url(/images/newnan-family.jpg);background-repeat:no-repeat;mix-blend-mode:screen}
+.lockup span:first-child{width:24%;aspect-ratio:452/370;background-size:339.82% auto;background-position:50.1% 26.5%;filter:contrast(1.75) brightness(1.15);mask-image:radial-gradient(ellipse 69% 67%,black 86%,transparent)}
+.lockup span:last-child{width:73%;aspect-ratio:1000/267;background-size:153.6% auto;background-position:54.5% 82.8%;filter:contrast(1.75) brightness(1.08)}
+#navMenu{gap:1.8vw;font-size:14px}
+#navMenu a:last-child{color:var(--gold)}
 #menuToggle{display:none}
-
-.welcome .phone{color:var(--accent);letter-spacing:.05em;font-size:15px;padding:9px 0}
-.signature{text-align:center;background:#10100f;padding:clamp(24px,4vw,72px) 0 clamp(54px,6vw,90px)}
-.welcome .signature h1{width:min(94vw,800px,108vh);aspect-ratio:1350/735;margin:0 auto;overflow:hidden;border-radius:4% / 7%;box-shadow:0 16px 38px #0006}
-.signature h1 img{display:block;width:113.78%;max-width:none;height:auto;transform:translate(-6.5%,-8.65%)}
-.welcome h2,.welcome h3{color:inherit;margin:0;line-height:1.15;font-weight:400}
-.welcome .meet{display:flex;align-items:center;gap:24px;font:400 clamp(24px,2.4vw,44px)/1.3 var(--display);align-self:center}
-.meet img{width:34%;aspect-ratio:4/5;height:auto;border-radius:50% 50% 3px 3px}
-.welcome .request{display:inline-block;background:#e5cfa5;color:#181611;padding:15px 28px;font-size:15px;font-weight:600;letter-spacing:.02em;margin-top:clamp(36px,4vw,64px);border-radius:3px}
-.welcome .request:hover{background:#fae5bf;text-decoration:none}
-.visit,#office-hours{display:grid;grid-template-columns:1fr 1fr;gap:10vw;padding:clamp(76px,8vw,135px) var(--edge)}
-.visit{background:#f8f5ee;color:#24221e}
-.welcome h2{font-size:clamp(38px,4vw,70px);margin-bottom:24px}
-.visit p{max-width:48ch;color:#514e46;margin:0 0 20px}
-.welcome .text-link{display:inline-block;border-bottom:1px solid #b6985c;font-size:15px;font-weight:600;padding-bottom:3px;text-decoration:none}
-.questions details{border-top:1px solid #d7cfc0}
-.questions details:last-child{border-bottom:1px solid #d7cfc0}
-.questions summary{display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;font-weight:600;cursor:pointer;padding:22px 0}
-.questions summary::-webkit-details-marker{display:none}
-.questions summary:after{content:"+";font:24px/1 Manrope;color:#84652e}
-.questions [open] summary:after{content:"−"}
-.questions .text-link{margin-bottom:24px}
-.questions p a,.care a{text-decoration:underline;text-underline-offset:4px}
-.care{display:grid;gap:13px;margin:0 0 20px}
-#office-hours{background:#22221f;color:#f7f3ea}
-#office-hours p{margin:0 0 14px;color:#ded9cf}
-#office-hours .telephone{display:block;color:var(--accent);margin-top:24px;font-size:21px}
-#office-hours h3{font-size:30px;margin-bottom:10px}
-#office-hours dl{margin:24px 0 0}
-#office-hours dl div{border-top:1px solid #ffffff30;display:flex;justify-content:space-between;padding:12px 0}
-#office-hours dd{text-align:right;margin:0}
-.welcome footer{font-size:13px;color:#c7c3ba;padding-block:36px;gap:20px;flex-wrap:wrap}
-.welcome footer nav{gap:12px 24px;flex-wrap:wrap}
+.intro{display:grid;grid-template-columns:53% 47%;align-items:center;background:#1a1917}
+.intro img{grid-column:2;grid-row:1;width:100%;height:clamp(480px,41vw,680px);object-fit:cover;object-position:50% 34%;mask-image:linear-gradient(90deg,transparent,black 32%)}
+.intro-copy{grid-column:1;grid-row:1;padding:56px 0 56px var(--pad);position:relative}
+.practice h1,.practice h2{font:400 clamp(36px,3.6vw,58px)/1.13 var(--display);color:inherit;letter-spacing:-.035em;margin:0}
+.practice h1{font-size:clamp(46px,5.25vw,90px)}
+.intro-copy p{max-width:38ch;margin:26px 0 32px;font-size:clamp(16px,1.25vw,20px);color:#eee9e0}
+.intro-copy p a{color:var(--gold)}
+.actions{gap:26px;font-weight:600;font-size:15px}
+.actions .call{padding:14px 25px;background:var(--gold);border-radius:3px;color:#171510}
+.actions .call:hover{background:#f0d9aa;text-decoration:none}
+.line,.request,.arrival a,#patient-reviews a{border-bottom:1px solid #aa8957;padding:3px 0}
+.arrival,#patient-reviews{justify-content:center;gap:clamp(20px,5vw,90px);padding:22px 5%;font-size:15px;background:#101010}
+.arrival strong{color:var(--gold);font-weight:600}
+.block{padding:clamp(60px,6vw,100px) var(--pad)}
+.treat,.visit{background:#faf7f1;color:#201e1b}
+.care{display:grid;grid-template-columns:repeat(3,1fr);column-gap:4vw;margin-top:38px}
+.care a{border-top:1px solid #d6cfc1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:19px 0;font-size:17px}
+.care a:after{content:"";width:8px;height:8px;border-right:1px solid #967441;border-top:1px solid #967441;transform:rotate(45deg);margin-right:5px;flex:none}
+.patients,.visit{display:grid;grid-template-columns:1fr 1fr;gap:9vw}
+.patients{background:#22211e}
+.patients h2{color:#efd6aa}
+.block p{margin:20px 0;max-width:46ch}
+.patients p{color:#ebe5dc}
+#december{font-size:14px;margin-top:32px}
+#december strong{display:block;color:var(--gold)}
+.visit dl{margin:24px 0 0}
+.visit dl div{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid #d6cfc1}
+.visit dd{margin:0;text-align:right}
+.location-links{gap:24px;flex-wrap:wrap}
+.visit iframe{width:100%;height:200px;border:none;display:block;margin-top:24px}
+#patient-reviews{padding-block:34px;background:#22211e}
+.practice footer{padding:34px 5%;justify-content:space-between;font-size:13px;color:#d5d0c7}
+.practice footer,.practice footer nav{flex-wrap:wrap;gap:16px 22px}
 @media(max-width:1100px){
- #menuToggle{display:grid;place-items:center;color:var(--accent);background:none;border:0;width:44px;height:44px;cursor:pointer}
- #navMenu{display:none;position:absolute;top:100%;left:0;right:0;padding:18px 7%;background:#10100f;max-height:75dvh;overflow:auto}
+ #menuToggle{display:grid;place-items:center;background:none;color:var(--gold);width:44px;height:44px;border:0;cursor:pointer}
+ #navMenu{display:none;position:absolute;top:100%;left:0;right:0;padding:16px 7%;background:#101010;max-height:80dvh;overflow:auto}
  #navMenu.active{display:block}
- #navMenu a{display:block;padding:13px 0;font-size:16px}
- .welcome header{padding:13px 5%}
- .visit,#office-hours{gap:6vw}
+ #navMenu a{display:block;padding:12px 0;font-size:16px}
+ .care{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
- .welcome{--edge:7vw}
- .welcome .meet{justify-content:center;font-size:clamp(25px,6vw,34px)}
- .meet img{width:clamp(72px,20vw,110px);aspect-ratio:1;object-fit:cover;border-radius:50%}
- .visit,#office-hours{grid-template-columns:1fr;gap:40px;padding-block:56px}
- .welcome h2{margin-bottom:18px}
- .questions summary{padding:19px 0}
- .welcome footer{padding-inline:var(--edge);padding-bottom:90px}
+ .practice header{padding:12px 5%}
+ .intro{display:block}
+ .intro img{height:min(78vw,400px);object-position:50% 32%;mask-image:linear-gradient(black 54%,transparent)}
+ .intro-copy{padding:0 var(--pad) 38px;margin-top:-44px}
+ .practice h1{font-size:clamp(38px,10.6vw,55px)}
+ .intro-copy p{margin:16px 0 24px;line-height:1.55;text-wrap:pretty}
+ .actions{gap:6vw;font-size:clamp(13px,3.6vw,16px)}
+ .actions .call{padding:13px 5vw}
+ .arrival{display:grid;grid-template-columns:1fr 1fr;justify-items:center;gap:10px;font-size:14px}
+ .arrival strong{grid-column:1/-1;font-size:16px}
+ .care,.patients,.visit{grid-template-columns:1fr}
+ .patients,.visit{gap:48px}
+ .care{margin-top:25px}
+ .care a{padding:13px 0;font-size:16px}
+ #patient-reviews{font-size:14px;flex-wrap:wrap}
+ .practice footer{padding-bottom:80px}
 }
