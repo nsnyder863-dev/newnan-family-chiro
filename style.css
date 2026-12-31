@@ -341,7 +341,7 @@ h1, h2, .page-hero h1, .article-card h2,
 
 
 /* Newnan Family — graphite and champagne */
-:root{--gold:#e6c483;--navy:#151414;--navy-2:#201e1c;--navy-3:#39332d;--copper:#805b21;--line:#dacfbf;--display:Georgia,"Times New Roman",serif}
+:root{--gold:#e6c483;--navy:#151414;--navy-2:#201e1c;--navy-3:#39332d;--copper:#805b21;--line:#dacfbf;--display:"Bodoni Moda",Georgia,"Times New Roman",serif}
 body .site-header,body .footer,.site-header .nav,body .mobile-action-bar{background:#0c0b0b;color:#fff8eb;border-color:#947645}
 .site-header .nav-wrap{padding:18px 0;max-width:1540px;width:94%}
 .site-header .brand{display:block;line-height:1}
@@ -372,9 +372,8 @@ body .home-office-summary{scroll-margin-top:110px}
 .nf-copy p:before{content:"";width:4vw;height:1px;background:currentColor}
 .nf-copy h1{font:400 5.75vw/1.04 var(--display);letter-spacing:-.049em;margin:1.8vw 0;color:inherit;max-width:none}
 .nf-copy em{color:#eecb85;display:block}
-.nf-art,.nf-sign{background-image:url(/images/nf-slate.webp);background-repeat:no-repeat}
+.nf-art{background-image:url(/images/nf-slate.webp);background-repeat:no-repeat}
 .nf-art{aspect-ratio:812/688;background-size:205.91% auto;background-position:100% 43.08%;mask-image:linear-gradient(90deg,transparent,#000 12%)}
-.nf-sign{width:34vw;aspect-ratio:568/86;background-size:294.37% auto;background-position:8.06% 59.41%;mix-blend-mode:screen}
 .nf-actions,.nf-links,.nf-links a{display:flex;align-items:center}
 .nf-actions{gap:3vw;margin-top:2.2vw}
 .nf-actions a,.nf-links a{font-size:clamp(15px,1.35vw,23px);color:#fff6e8}
@@ -393,7 +392,6 @@ body .home-office-summary{scroll-margin-top:110px}
  .nf-copy p{justify-content:center;font-size:11px;gap:12px}
  .nf-copy p:after{content:"";width:4vw;height:1px;background:currentColor}
  .nf-copy h1{font-size:min(11.6vw,66px);margin:14px auto}
- .nf-sign{margin:auto;width:min(72vw,350px)}
  .nf-actions{justify-content:center;gap:5vw;margin-top:18px}
  .nf-actions .btn{padding:12px 14px}
  .nf-actions a{font-size:clamp(13px,3.6vw,17px)}
@@ -406,7 +404,6 @@ body .mobile-action-bar a:nth-child(3){background:#e6c483;color:#131111}
 .site-header .brand{aspect-ratio:auto;overflow:visible}
 .nf-actions .btn-primary{color:#100d08;width:auto;white-space:nowrap}
 .nf-actions a{white-space:nowrap}
-.nf-sign{filter:contrast(1.25)}
 @media(max-width:760px){
  .site-header .nav-wrap{padding:10px 0}
  .nf-actions .btn-primary{gap:6px}
@@ -415,3 +412,30 @@ body .mobile-action-bar a:nth-child(3){background:#e6c483;color:#131111}
 body.page-schedule .appointment-intro{background:linear-gradient(115deg,#090909,#24211f);color:#f8f0e4}
 body.page-schedule .appointment-intro :is(h1,p){color:inherit}
 body.page-schedule .appointment-intro :is(.eyebrow,a){color:#ebc785}
+
+/* Editorial typography */
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Bodoni Moda";src:url(/fonts/bodoni-moda-latin-400-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:Cinzel;src:url(/fonts/cinzel-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Manrope;src:url(/fonts/manrope-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Manrope;src:url(/fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+body,body :is(button,input,textarea,select,.btn,.nav,.eyebrow,.nf-copy p){font-family:Manrope,Arial,sans-serif}
+body :is(h1,h2,h3){font-family:var(--display);font-weight:400;letter-spacing:-.025em;line-height:1.18}
+body .nf-name,.nf-doctor{font-family:Cinzel,Georgia,serif;font-weight:500}
+.nf-name small{font-family:Manrope,Arial,sans-serif;letter-spacing:.42em}
+.nf-copy h1{font-size:4.85vw;line-height:1.14;letter-spacing:-.038em;margin:1.55vw 0 2.3vw}
+.nf-copy em{color:#e7c78b}
+.nf-copy p{font-size:clamp(10px,.85vw,18px);font-weight:600;letter-spacing:.38em}
+.nf-doctor{display:flex;align-items:center;gap:1.3vw;font-size:clamp(14px,1.36vw,28px);letter-spacing:.13em;color:#f1e6d4}
+.nf-doctor:after{content:"";width:5vw;height:1px;background:#9a7947}
+.nf-actions{margin-top:3vw}
+.nf-actions a,.nf-links a{font-size:clamp(14px,1.1vw,22px);letter-spacing:.035em}
+.nf-actions .btn-primary{border-radius:2px;background:linear-gradient(120deg,#cfa969,#efdbad,#d3b075)}
+@media(max-width:760px){
+ .nf-copy h1{font-size:min(9.9vw,64px);margin:16px auto 20px}
+ .nf-doctor{justify-content:center;font-size:clamp(13px,3.7vw,18px)}
+ .nf-doctor:after{display:none}
+ .nf-actions{margin-top:24px}
+ .nf-actions a{font-size:clamp(12px,3.4vw,16px)}
+ .nf-links a{font-size:12px}
+}
